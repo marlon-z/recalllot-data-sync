@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source_url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-  "fetched_at": "2026-12-23T02:23:25+00:00",
-  "record_count": 1249,
-  "sha256": "f36dcf912caf8790cf85f75c3fff705c4d8c4d44aea9d371407b512e2d16c0ed",
-  "compressed_sha256": "4b8ba5847c9aa9082f504559d7eaac3d3d9f5ab78be7c6f306669e99c65d6472",
-  "upstream_date": "2026-12-18",
+  "fetched_at": "2026-12-23T10:04:31+00:00",
+  "record_count": 1250,
+  "sha256": "3ecae58983315d05faebe7c7dd0347ad73d11e184c70b598dec3a9b726f2b7b7",
+  "compressed_sha256": "3b7d331df2e794cef9928a3901dd6cf82f905b271d95930f5484c066943c3492",
+  "upstream_date": "2026-12-22",
   "file": "usda.json.gz"
 }
